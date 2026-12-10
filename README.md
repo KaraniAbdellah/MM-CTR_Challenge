@@ -4,6 +4,10 @@ A lightweight MLP solution for **Task 2: Multimodal CTR Prediction** from the MM
 
 ---
 
+[![Watch the video](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+
+---
+
 ## 1. Overview
 
 Multimodal recommendation is one of the most active topics in the research community. The challenge is split into two sub-tasks to meet the low-latency needs of industrial online inference:
