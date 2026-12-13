@@ -4,7 +4,9 @@ A lightweight MLP solution for **Task 2: Multimodal CTR Prediction** from the MM
 
 ---
 
-[![Watch the video](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+[![Watch the video](https://img.youtube.com/vi/CttIiV1rxDc/maxresdefault.jpg)](https://www.youtube.com/watch?v=CttIiV1rxDc)
+
+> 🎥 **Video walkthrough:** [Watch on YouTube](https://youtu.be/CttIiV1rxDc)
 
 ---
 
